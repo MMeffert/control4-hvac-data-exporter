@@ -1,0 +1,38 @@
+{
+  "100,1138": {
+    "device_id": "100",
+    "device_name": "Living Room",
+    "variable_id": "1138",
+    "variable_name": "HUMIDITY"
+  },
+  "100,1130": {
+    "device_id": "100",
+    "device_name": "Living Room",
+    "variable_id": "1130",
+    "variable_name": "TEMPERATURE_F"
+  },
+  "200,1": {
+    "device_id": "200",
+    "device_name": "BMS Monitor",
+    "variable_id": "1",
+    "variable_name": "TEMPERATURE_OUTDOOR"
+  },
+  "200,2": {
+    "device_id": "200",
+    "device_name": "BMS Monitor",
+    "variable_id": "2",
+    "variable_name": "TEMPERATURE_OUTDOOR_FORECAST"
+  },
+  "101,1130": {
+    "device_id": "101",
+    "device_name": "Bedroom 1",
+    "variable_id": "1130",
+    "variable_name": "TEMPERATURE_F"
+  },
+  "101,1138": {
+    "device_id": "101",
+    "device_name": "Bedroom 1",
+    "variable_id": "1138",
+    "variable_name": "HUMIDITY"
+  }
+}
